@@ -1,0 +1,30 @@
+:root {
+  /* Font Size Scale */
+  --s-1: 0.6875rem;
+
+  /* ----- Font Size ----- */
+  --text-xsm: var(--s-1);
+
+  /* ----- Color ----- */
+  --color-blue: hsl(228, 45%, 44%);
+}
+
+/* ----- CSS Universal ----- */
+*,
+*:before,
+*:after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ----- CSS ----- */
+
+.attribution {
+  font-size: var(--text-xsm);
+  text-align: center;
+}
+
+.attribution a {
+  color: var(--color-blue);
+}
